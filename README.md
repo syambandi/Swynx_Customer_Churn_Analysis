@@ -96,6 +96,6 @@ These cases cover selected input conditions and do not represent exhaustive vali
 ## 10. Conclusion
 The customer history preparation task was completed using Microsoft Excel.
 
-Missing values and duplicate records were inspected, contract types were encoded, a group-based split plan was documented, and three validation cases were successfully tested.
+Missing values and duplicate records were inspected, contract types were encoded, and a group-based split plan was documented. Three validation cases were recorded in Excel.
 
-The clean customer history table and supporting validation evidence are prepared for internship submission.
+The clean customer history table, split plan, and validation results are documented for internship submission.
