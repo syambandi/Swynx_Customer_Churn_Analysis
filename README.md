@@ -69,17 +69,21 @@ All records belonging to one customer should remain in the same split to prevent
 
 Note: This is a proposed split plan. An actual train/test split was not performed.
 
-## 8. Validation Results
+#### 8. Validation Results
 
-Three validation cases were performed.
+Three validation cases were documented in the Excel Validation_Results worksheet.
 
-| Test | Description | Result |
-|---|---|---|
-| T01 | Normal input | PASS |
-| T02 | Missing or empty input | PASS |
-| T03 | Invalid contract | PASS |
+| Test | Description | Expected Result | Observed Result | Status |
+|---|---|---|---|---|
+| T01 | Normal input | Valid input | Valid input | PASS |
+| T02 | Missing or empty input | Missing input detected | Missing input detected | PASS |
+| T03 | Invalid contract | Invalid contract detected | Invalid contract detected | PASS |
 
-All three tests produced their expected observed results.
+The expected and observed results were recorded and compared in Excel.
+
+A screenshot of the Validation_Results worksheet is maintained as supporting documentation.
+
+These cases cover selected input conditions and do not represent exhaustive validation.
 
 ## 9. Assumptions and Limitations
 - The dataset contains synthetic practice records.
